@@ -1,0 +1,88 @@
+/* Basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(to bottom, #a8e4f0 0%, #c1f0c2 100%);
+  /* Blue sky fading into green ground */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+/* Menu styles */
+.menu {
+  text-align: center;
+}
+
+.menu h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.characters {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+/* Character sprite options in selection menu */
+.character-option {
+  width: 120px;
+  height: 120px;
+  cursor: pointer;
+  border: 4px solid transparent;
+  border-radius: 8px;
+  transition: border-color 0.2s;
+}
+
+.character-option:hover {
+  border-color: #ffcb05;
+}
+
+.instructions {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Game area styles */
+#gameContainer {
+  position: relative;
+  text-align: center;
+}
+
+#gameCanvas {
+  border: 4px solid #333;
+  background: #ffffff;
+}
+
+#scoreboard {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+#gameMessage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 20px 40px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 4px solid #333;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  z-index: 10;
+}
+
+.hidden {
+  display: none;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokémon Jump</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Character selection menu -->
+    <div id="menu" class="menu">
+      <h1>Choose your Pokémon</h1>
+      <div class="characters">
+        <!-- Use remote sprites from PokeAPI so we don't need to store images in this repo -->
+        <img
+          src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png"
+          alt="Bulbasaur"
+          class="character-option"
+          data-character="bulbasaur"
+        />
+        <img
+          src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png"
+          alt="Charmander"
+          class="character-option"
+          data-character="charmander"
+        />
+        <img
+          src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png"
+          alt="Squirtle"
+          class="character-option"
+          data-character="squirtle"
+        />
+      </div>
+      <p class="instructions">
+        Use the left arrow key to move forward and the up arrow key to jump.
+        Collect 20 berries to win!
+      </p>
+    </div>
+
+    <!-- Game container -->
+    <div id="gameContainer" class="hidden">
+      <canvas id="gameCanvas" width="800" height="400"></canvas>
+      <div id="scoreboard">Berries: <span id="score">0</span>/20</div>
+      <div id="gameMessage" class="hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
